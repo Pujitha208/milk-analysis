@@ -1,0 +1,8 @@
+analyser_id,centre_code,measure,species,fault_start,fault_end,litres_affected,bias_used,estimated_inr,direction,method_note
+A05,C05,fat,buffalo,2026-09-14,2026-11-29,240415.2,-0.253095,-189085.97,Farmers underpaid,Firmware v3.2; 42 valid QC retests; estimate only.
+A09,C09,fat,buffalo,2026-09-07,2026-10-25,126204.8,-0.061875,-24048.15,Farmers underpaid,Spread instability; net mean provisional.
+A09,C09,fat,cow,2026-09-07,2026-10-25,124493.0,-0.061875,-23722.67,Farmers underpaid,Spread instability; net mean provisional.
+A09,C09,snf,buffalo,2026-09-07,2026-10-25,126204.8,-0.027089,-9397.01,Farmers underpaid,Spread instability; net mean provisional.
+A09,C09,snf,cow,2026-09-07,2026-10-25,124493.0,-0.027089,-9269.81,Farmers underpaid,Spread instability; net mean provisional.
+A12,C12,snf,buffalo,2026-10-12,2026-11-29,173699.9,0.276053,133113.68,Farmers overpaid,76 valid QC retests; estimate only.
+A12,C12,snf,cow,2026-10-12,2026-11-29,115292.9,0.276053,88358.68,Farmers overpaid,76 valid QC retests; estimate only.
