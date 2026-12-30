@@ -1,0 +1,6 @@
+feedback_ref,centre_analyser,assessment,evidence,recommended_reply
+FB-01,C05 / A05,Supported,Buffalo fat bias became materially negative after 14 Sep firmware update; cow readings remain near zero.,Investigate firmware v3.2 and review affected buffalo payouts.
+FB-02,C09 / A09,Supported in part,Fat and SNF spread widened after 5 Sep tubing replacement; recovered after 24 Oct chamber cleaning.,Inspect tubing and chamber; do not infer stable directional bias.
+FB-03,C03 / A03,Not supported,A03 meets fat and SNF limits in all required periods.,Explain sampled evidence and continue routine QC.
+FB-04,C10 / A10,Not supported,A10 passes; evening fat mean +0.011 is not higher than morning +0.027.,No evidence of shift-specific setting; continue monitoring.
+FB-05,C07 / A07,Not supported by available QC,A07 passes all required periods.,Share retest summary and review individual payment records if disputed.
