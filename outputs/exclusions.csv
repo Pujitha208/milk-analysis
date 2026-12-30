@@ -1,0 +1,7 @@
+exclusion_reason,fat_rows_removed_or_invalid,snf_rows_removed_or_invalid,rule
+Tested more than 24h after collection,95,95,Both measures; independent filter count
+Sample arrived above 8.0 C,65,65,Both measures; independent filter count
+Failed technician/date fat control,212,0,Fat only
+Failed technician/date SNF control,0,5,SNF only
+Missing lab result,0,0,Measure-specific
+Lab value above 15 (typing error),6,2,Excluded; not corrected without paper register
