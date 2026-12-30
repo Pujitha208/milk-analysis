@@ -1,0 +1,4 @@
+technician,days_tested,fat_mean_error,fat_outside_tolerance,snf_mean_error,snf_outside_tolerance
+LT-1,105,-0.00095,0,0.00438,0
+LT-2,104,-0.00125,0,-0.00077,0
+LT-3,104,0.01885,17,0.00038,1
